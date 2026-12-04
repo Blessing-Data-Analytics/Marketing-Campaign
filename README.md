@@ -1,4 +1,4 @@
-#  Bank Marketing Campaign Analysis | Excel + SQL
+#  Bank Marketing Campaign Analysis | Excel 
 
 ## Project Overview
 
@@ -230,7 +230,8 @@ The interactive dashboard provides an overview of:
 * Previous Campaign Outcomes
 * Customer Financial Characteristics
 
-![<img width="5329" height="4901" alt="github marketing" src="https://github.com/user-attachments/assets/05f777a9-fbf5-4989-8169-65384d6fff7e" />]
+![<img width="821" height="767" alt="image" src="https://github.com/user-attachments/assets/184a9524-8f75-4ee3-8d6b-c926f21f9612" />
+]
 
 
 ## Skills Demonstrated
